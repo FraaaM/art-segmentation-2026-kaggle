@@ -1,0 +1,1 @@
+# art-segmentation-2026-kaggle
